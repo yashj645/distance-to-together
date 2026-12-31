@@ -265,6 +265,31 @@
       </div>
     </section>
 
+    <!-- Unlocked 2027 Story Link Card (hidden until midnight IST / preview) -->
+    <section id="storyLinkCard" class="w-full max-w-2xl mt-6 hidden">
+      <div class="glass-card rounded-3xl p-6 sm:p-8 text-center border border-amber-200/30">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-amber-200/30 bg-amber-200/10 text-[10px] tracking-[0.2em] uppercase text-amber-200 mb-3">
+          <span>★</span>
+          <span>Surprise Unlocked</span>
+        </div>
+        <h3 class="font-serif-display text-2xl sm:text-3xl text-stone-100 mb-2">
+          I made something else <span class="italic text-amber-200">for you.</span>
+        </h3>
+        <p class="text-xs sm:text-sm text-slate-300/85 max-w-md mx-auto leading-relaxed mb-5">
+          A little interactive story with my promises for 2027 and a few of my favorite memories of us.
+        </p>
+        <a
+          href="https://for-aashi-our-2027.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-gradient-to-r from-[#f2ce8a] to-[#e5b869] text-[#070b14] text-xs sm:text-sm font-semibold tracking-wide shadow-[0_10px_30px_rgba(242,206,138,0.3)] hover:scale-[1.02] active:scale-[0.98] transition-transform"
+        >
+          <span>Open your 2027 story</span>
+          <span>→</span>
+        </a>
+      </div>
+    </section>
+
     <!-- Indore Wedding Countdown -->
     <section class="w-full max-w-2xl mt-12">
       <div class="glass-card rounded-3xl p-6 sm:p-8 text-center">
@@ -375,6 +400,7 @@
     const lockOverlay = document.getElementById('lockOverlay');
     const lockIconBtn = document.getElementById('lockIconBtn');
     const letterContent = document.getElementById('letterContent');
+    const storyLinkCard = document.getElementById('storyLinkCard');
     const heroBadgeText = document.getElementById('heroBadgeText');
     const heroSubtext = document.getElementById('heroSubtext');
     const nyTargetCaption = document.getElementById('nyTargetCaption');
@@ -461,6 +487,9 @@
       if (letterContent) {
         letterContent.classList.remove('letter-locked-blur');
         letterContent.classList.add('letter-unlocked');
+      }
+      if (storyLinkCard) {
+        storyLinkCard.classList.remove('hidden');
       }
       if (heroBadgeText) {
         heroBadgeText.textContent = 'Welcome to 2027 • Our Year';
